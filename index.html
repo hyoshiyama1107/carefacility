@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>介護福祉施設 ひだまりケア｜暮らしと働く人を、やさしく支える</title>
+  <meta name="description" content="ひだまりケアは、ご利用者さま、ご家族、職員、そして地域の方が安心して過ごせる介護福祉施設です。施設のご案内、採用情報、ケアマネージャーの方へのご案内をまとめています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============== ヘッダー ============== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">ひだまりケア</span>
+      </a>
+
+      <nav class="global-nav" id="globalNav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#about">施設について</a></li>
+          <li><a href="#life">暮らし</a></li>
+          <li><a href="recruit.html">採用情報</a></li>
+          <li><a href="caremanager.html">相談員の方へ</a></li>
+          <li><a href="#news">お知らせ</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">見学・相談する</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="globalNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============== ファーストビュー ============== -->
+    <section class="hero">
+      <!-- ファーストビュー背景スライドショー（script.js の heroImages 配列を順にフェード表示） -->
+      <div class="hero-slides" id="heroSlides" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="hero-lead">介護福祉施設 ひだまりケア</p>
+        <h1 class="hero-title"><span class="pc-only nowrap">ここで過ごす人も、ここで働く人も、</span><span class="sp-only nowrap">過ごす人も、働く人も、</span><br><span class="nowrap">ほっとできる場所に。</span></h1>
+        <p class="hero-sub">ひだまりケアは、<span class="nowrap">ご利用者さま</span>の<span class="nowrap">日々の暮らし</span>と、<span class="nowrap">ご家族</span>の安心、そして<span class="nowrap">職員</span>の<span class="nowrap">働きやすさ</span>を大切にしている介護福祉施設です。</p>
+
+        <div class="hero-ctas">
+          <a href="family.html" class="hero-cta hero-cta-primary">
+            <span class="hero-cta-label">入居をご検討の方へ</span>
+            <span class="hero-cta-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="recruit.html" class="hero-cta">
+            <span class="hero-cta-label">採用情報を見る</span>
+            <span class="hero-cta-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="caremanager.html" class="hero-cta">
+            <span class="hero-cta-label">相談員の方へ</span>
+            <span class="hero-cta-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#audience" class="hero-scroll" aria-label="下にスクロール">
+        <span></span>
+      </a>
+    </section>
+
+
+    <!-- ============== 目的別入口 ============== -->
+    <section class="audience" id="audience">
+      <div class="container">
+        <div class="audience-head">
+          <p class="section-label">ご案内</p>
+          <h2 class="section-title"><span class="nowrap">あなたに合った情報を、</span><br class="sp-only"><span class="nowrap">こちらからご覧ください。</span></h2>
+          <p class="section-lead"><span class="nowrap">ご家族</span>、<span class="nowrap">求職者</span>の方、<span class="nowrap">地域の支援者</span>の方が、それぞれ必要な情報に迷わずたどり着けるようご案内しています。</p>
+        </div>
+
+        <ul class="audience-list">
+
+          <li class="audience-item audience-item-1">
+            <!-- 目的別入口：ご家族向けの写真（家族とスタッフが相談している様子） -->
+            <div class="audience-photo audience-photo-family" role="img" aria-label="ご利用者さま・ご家族とスタッフが、リビングで書類を見ながら穏やかに相談している様子"></div>
+            <div class="audience-body">
+              <p class="audience-tag">ご家族の方へ</p>
+              <h3 class="audience-title"><span class="nowrap">入居をご検討の</span><span class="nowrap">ご家族へ</span></h3>
+              <p class="audience-text">施設の雰囲気、日々の過ごし方、<span class="nowrap">スタッフ体制</span>、見学の流れまで。<span class="nowrap">ご家族</span>が施設を選ぶときに気になることを、できるだけ<span class="nowrap">素直に</span>お伝えしています。</p>
+              <a href="family.html" class="text-link">ご家族向けページを見る</a>
+            </div>
+          </li>
+
+          <li class="audience-item audience-item-2">
+            <!-- 目的別入口：求職者向けの写真（スタッフ同士の会話） -->
+            <div class="audience-photo audience-photo-recruit" role="img" aria-label="若手スタッフ同士が、明るい執務室で打ち合わせをしている様子"></div>
+            <div class="audience-body">
+              <p class="audience-tag">求職者の方へ</p>
+              <h3 class="audience-title"><span class="nowrap">介護のお仕事を</span><span class="nowrap">探している方へ</span></h3>
+              <p class="audience-text">働く環境、<span class="nowrap">職員</span>の雰囲気、教育体制、<span class="nowrap">募集要項</span>などをまとめています。経験者の方も、<span class="nowrap">これから介護の仕事を始める方</span>も、<span class="nowrap">まずは</span>のぞいてみてください。</p>
+              <a href="recruit.html" class="text-link">採用ページを見る</a>
+            </div>
+          </li>
+
+          <li class="audience-item audience-item-3">
+            <!-- 目的別入口：相談員向けの写真（連携・相談のイメージ） -->
+            <div class="audience-photo audience-photo-caremanager" role="img" aria-label="施設の相談員が、来訪者と窓口で穏やかに対面相談している様子"></div>
+            <div class="audience-body">
+              <p class="audience-tag">支援者の方へ</p>
+              <h3 class="audience-title"><span class="nowrap">ケアマネ・</span><span class="nowrap">相談員の方へ</span></h3>
+              <p class="audience-text"><span class="nowrap">受け入れ体制</span>、<span class="nowrap">相談の進め方</span>、<span class="nowrap">地域連携</span>の流れなどを<span class="nowrap">ご案内しています</span>。<span class="nowrap">ご利用者さま</span>にとって<span class="nowrap">最適な選択</span>が<span class="nowrap">できるよう</span>、<span class="nowrap">丁寧にお話を伺います</span>。</p>
+              <a href="caremanager.html" class="text-link">相談員向けページを見る</a>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ============== 施設の想い ============== -->
+    <section class="philosophy" id="about">
+      <div class="container">
+
+        <div class="section-heading">
+          <h2 class="section-heading__text"><span class="nowrap">安心は、</span><br class="sp-only"><span class="nowrap">日々の小さな関わりから。</span></h2>
+        </div>
+
+        <div class="philosophy-inner">
+
+          <div class="philosophy-text">
+            <div class="philosophy-body">
+              <p>私たちは、介護を「作業」ではなく、その方らしい暮らしを支える仕事だと考えています。</p>
+              <p>朝のあいさつ、食卓での何気ない会話、季節の変わり目に感じる肌寒さ。<span class="nowrap">ご利用者さま</span>の表情や言葉、日々の小さな変化に気づきながら、<span class="nowrap">ご家族</span>にも、働く<span class="nowrap">職員</span>にも安心していただける施設をつくっていきたい。</p>
+              <p>特別なことではなく、当たり前のことを丁寧に重ねていく。そのくり返しの先に、ひだまりケアらしい暮らしがあると思っています。</p>
+              <p class="philosophy-sign">施設長　山田 和子</p>
+            </div>
+          </div>
+
+          <div class="philosophy-visual">
+            <!-- 施設の想いセクション画像（CSS .philosophy-photo の background-image で指定） -->
+            <div class="philosophy-photo" role="img" aria-label="明るいリビングのソファで、ご利用者さまと若いスタッフが向かい合って穏やかに会話している様子"></div>
+            <p class="philosophy-caption">― 朝のひととき、リビングにて</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============== 3つの特徴 ============== -->
+    <section class="features">
+      <div class="container">
+
+        <div class="features-head">
+          <div class="section-heading">
+            <h2 class="section-heading__text"><span class="nowrap">ひだまりケアの</span><br class="sp-only"><span class="nowrap">3つの特徴</span></h2>
+          </div>
+        </div>
+
+        <ol class="features-list">
+          <li class="feature">
+            <p class="feature-num">01</p>
+            <h3 class="feature-title">暮らしが見える、安心感</h3>
+            <p class="feature-text">日々の過ごし方や施設の雰囲気が伝わるよう、生活の様子を写真や言葉で丁寧にお伝えしています。ホームページを見るだけでも、なんとなく雰囲気が伝わるように。</p>
+          </li>
+
+          <li class="feature">
+            <p class="feature-num">02</p>
+            <h3 class="feature-title">相談しやすいスタッフ体制</h3>
+            <p class="feature-text"><span class="nowrap">ご家族</span>や支援者の方が不安を抱え込まないよう、気になったことをすぐに聞ける関係づくりを大切にしています。「こんなこと聞いていいのかな」も、どうぞ気軽にお声がけください。</p>
+          </li>
+
+          <li class="feature">
+            <p class="feature-num">03</p>
+            <h3 class="feature-title">働く人にも、やさしい環境</h3>
+            <p class="feature-text"><span class="nowrap">職員</span>が無理なく働けることが、<span class="nowrap">ご利用者さま</span>へのより良いケアにつながると考えています。続けられる働き方を、一緒に考えていける職場を目指しています。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- ============== 施設での暮らし ============== -->
+    <section class="life" id="life">
+      <div class="container">
+
+        <div class="life-head">
+          <div class="section-heading">
+            <h2 class="section-heading__text"><span class="nowrap">写真で見る、</span><br class="sp-only"><span class="nowrap">ひだまりケアの暮らし</span></h2>
+          </div>
+          <p class="section-lead life-lead">朝起きて、食事をして、誰かと話して、季節を感じる。特別なことはなくても、ここでの一日には<span class="nowrap">小さな楽しみ</span>があります。</p>
+        </div>
+
+        <div class="life-gallery">
+
+          <!-- 大きい写真：共有スペース -->
+          <figure class="life-card life-card-hero">
+            <!-- 暮らし：共有スペース画像（images/life-living.jpg） -->
+            <div class="life-photo life-photo-living" role="img" aria-label="木の温もりがある明るい共有リビング。大きな窓から緑が見える"></div>
+            <figcaption>
+              <h3 class="life-card-title">共有スペース</h3>
+              <p class="life-card-text">大きな窓から自然光が入る、ゆったりと過ごせるリビング。</p>
+            </figcaption>
+          </figure>
+
+          <!-- 小さい写真：食事 -->
+          <figure class="life-card life-card-small life-card-meal">
+            <!-- 暮らし：食事画像（images/life-meal.jpg） -->
+            <div class="life-photo life-photo-meal" role="img" aria-label="ご飯・味噌汁・焼き魚・煮物を盛り付けた、彩りのある和定食"></div>
+            <figcaption>
+              <h3 class="life-card-title">お食事</h3>
+              <p class="life-card-text">旬の食材を取り入れ、彩りのある献立を<span class="nowrap">心がけています</span>。</p>
+            </figcaption>
+          </figure>
+
+          <!-- 小さい写真：レクリエーション -->
+          <figure class="life-card life-card-small life-card-recreation">
+            <!-- 暮らし：レクリエーション画像（images/life-recreation.jpg） -->
+            <div class="life-photo life-photo-recreation" role="img" aria-label="ご利用者さま同士で折り紙を楽しんでいる手元の様子"></div>
+            <figcaption>
+              <h3 class="life-card-title">レクリエーション</h3>
+              <p class="life-card-text">無理のない範囲で、みんなで笑える時間を大切にしています。</p>
+            </figcaption>
+          </figure>
+
+          <!-- 横長写真：季節の行事 -->
+          <figure class="life-card life-card-wide">
+            <!-- 暮らし：季節の行事画像（images/life-event.jpg） -->
+            <div class="life-photo life-photo-event" role="img" aria-label="満開の桜と、青空のもとに広がる施設の外観。春の花見の季節"></div>
+            <figcaption>
+              <h3 class="life-card-title">季節の行事</h3>
+              <p class="life-card-text">花見、夏祭り、敬老の日。一年を通じて季節を感じられる暮らしを。</p>
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============== 採用導線 ============== -->
+    <section class="recruit-band">
+      <div class="recruit-inner">
+
+        <div class="recruit-photo-wrap">
+          <!-- 採用導線セクション画像（images/recruit.jpg） -->
+          <div class="recruit-photo" role="img" aria-label="施設のスタッフ3名が、テーブルを囲んで笑顔で打ち合わせをしている様子"></div>
+        </div>
+
+        <div class="recruit-text">
+          <p class="section-label section-label-light">採用情報</p>
+          <h2 class="recruit-title"><span class="nowrap">ここなら続けられそう。</span><br><span class="nowrap">そう思える職場を</span><br class="sp-only"><span class="nowrap">目指しています。</span></h2>
+          <div class="recruit-body">
+            <p><span class="nowrap">介護の仕事</span>は、<span class="nowrap">人と向き合う仕事</span>です。だからこそ、<span class="nowrap">職員同士</span>が<span class="nowrap">相談しやすく</span>、<span class="nowrap">無理なく成長できる</span><span class="nowrap">環境づくり</span>を大切にしています。</p>
+            <p>経験のある方も、はじめての方も。まずは一度、<span class="nowrap">職場の雰囲気</span>を<span class="nowrap">見にきてください</span>。</p>
+          </div>
+
+          <blockquote class="recruit-voice">
+            <p>「わからないことを、その日のうちに聞ける<span class="nowrap">雰囲気があります</span>。<span class="nowrap">一人で抱え込まなくていい職場</span>って、<span class="nowrap">こういうことなんだな</span>と<span class="nowrap">感じています</span>。」</p>
+            <cite>― <span class="nowrap">介護職員</span>　入職3年目</cite>
+          </blockquote>
+
+          <a href="recruit.html" class="btn-line btn-line-light">採用情報を見る</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============== お知らせ ============== -->
+    <section class="news" id="news">
+      <div class="container news-inner">
+
+        <div class="section-heading">
+          <h2 class="section-heading__text">お知らせ</h2>
+        </div>
+
+        <ul class="news-list">
+          <li class="news-item">
+            <time class="news-date" datetime="2026-05-01">2026.05.01</time>
+            <span class="news-cat">お知らせ</span>
+            <a href="#" class="news-title-link">施設見学の受付を開始しました</a>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-04-20">2026.04.20</time>
+            <span class="news-cat">行事</span>
+            <a href="#" class="news-title-link">春のレクリエーションを行いました</a>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-04-10">2026.04.10</time>
+            <span class="news-cat">採用</span>
+            <a href="#" class="news-title-link">採用情報を更新しました</a>
+          </li>
+        </ul>
+
+        <p class="news-more-wrap">
+          <a href="#" class="news-more">お知らせ一覧へ</a>
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- ============== 大きめCTA ============== -->
+    <section class="contact-cta" id="contact">
+      <div class="container contact-cta-inner">
+
+        <div class="section-heading">
+          <h2 class="section-heading__text"><span class="nowrap">まずは見学・相談だけでも、</span><br><span class="nowrap">大丈夫です。</span></h2>
+        </div>
+
+        <p class="contact-cta-text">施設の雰囲気を知りたい方、入居についてご相談したい方、採用について少し話を聞いてみたい方も、お気軽にお問い合わせください。<span class="nowrap">ご家族</span>の状況に合わせて、<br class="sp-only">できる限り柔軟にご相談を承ります。</p>
+
+        <div class="contact-cta-buttons">
+          <a href="#" class="btn btn-primary">見学・相談する</a>
+          <a href="recruit.html" class="btn btn-outline">採用について問い合わせる</a>
+        </div>
+
+        <p class="contact-cta-tel">
+          <span class="contact-cta-tel-label">お電話でのご相談</span>
+          <a href="tel:0520000000">052-000-0000</a>
+          <span class="contact-cta-tel-sub">受付時間 9:00 - 18:00（日曜・祝日を除く）</span>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============== フッター ============== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <p class="footer-logo">介護福祉施設 ひだまりケア</p>
+        <address class="footer-address">
+          〒460-0000<br>
+          愛知県名古屋市〇〇区〇〇町1-2-3<br>
+          TEL <a href="tel:0520000000">052-000-0000</a>　/　FAX 052-000-0001
+        </address>
+      </div>
+
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <div class="footer-nav-col">
+          <p class="footer-nav-title">施設について</p>
+          <ul>
+            <li><a href="#about">ひだまりケアとは</a></li>
+            <li><a href="#life">施設での暮らし</a></li>
+            <li><a href="#news">お知らせ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <p class="footer-nav-title">お探しの方へ</p>
+          <ul>
+            <li><a href="family.html">ご家族の方</a></li>
+            <li><a href="recruit.html">求職者の方</a></li>
+            <li><a href="caremanager.html">相談員の方</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <p class="footer-nav-title">お問い合わせ</p>
+          <ul>
+            <li><a href="#contact">見学・相談</a></li>
+            <li><a href="#">資料請求</a></li>
+            <li><a href="#">よくあるご質問</a></li>
+          </ul>
+        </div>
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      <small class="copyright">© 2026 介護福祉施設 ひだまりケア</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
